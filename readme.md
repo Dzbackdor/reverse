@@ -16,7 +16,7 @@ Pastikan sistem Anda (Linux/WSL) telah terinstal:
 *   `openssh-client` (Biasanya sudah terinstal bawaan di Linux/WSL).
 *   `ncat` atau `netcat` (nc).
 *   Akses untuk mengunggah file ke *web server* target (melalui FTP, cPanel File Manager, dll).
-*   File `shell.php` (PHP Reverse Shell Payload).
+*   File `reverse.php` (PHP Reverse Shell Payload).
 
 ---
 

